@@ -1,0 +1,26 @@
+ul.social-network{
+    list-style: 0;
+    padding: 0;
+}
+ul.social-network li{
+    display: inline;
+    margin: 0 ;
+    padding: 5px;
+}
+.fa{
+    font-size: 50pt;
+    color: white;
+    padding: 10px;
+}
+.fa-facebook:hover{
+    color: #7b0c1d;
+    text-decoration: none;
+}
+.fa-instagram:hover{
+    color: #2fb614;
+    text-decoration: none;
+}
+.fa-linkedin:hover{
+    color: #fa198d;
+    text-decoration: none;
+}
