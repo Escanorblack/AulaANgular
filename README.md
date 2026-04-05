@@ -1,27 +1,64 @@
-# Meuprimeiroangular
+# 🚀 Projeto Angular - Aplicação Web
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.2.19.
+## 📌 Sobre o projeto
 
-## Development server
+Este projeto foi desenvolvido com o objetivo de praticar e consolidar conhecimentos em Angular, um dos principais frameworks utilizados no desenvolvimento front-end moderno.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+A aplicação simula um sistema web, explorando conceitos fundamentais da estrutura de aplicações Angular.
 
-## Code scaffolding
+---
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## 🛠 Tecnologias utilizadas
 
-## Build
+* Angular
+* TypeScript
+* HTML
+* CSS
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+---
 
-## Running unit tests
+## 🎯 Objetivo
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Desenvolver habilidades práticas em:
 
-## Running end-to-end tests
+* Criação de componentes
+* Organização modular da aplicação
+* Estruturação de projetos Angular
+* Boas práticas de desenvolvimento front-end
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+---
 
-## Further help
+## 🚀 Aprendizados
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Durante o desenvolvimento deste projeto, foi possível:
+
+* Compreender a estrutura de um projeto Angular
+* Trabalhar com componentes e templates
+* Organizar o código de forma modular
+* Evoluir no desenvolvimento de aplicações front-end modernas
+
+---
+
+## 📸 Demonstração
+
+*(Adicione prints do projeto aqui)*
+
+---
+
+## 💡 Contexto
+
+Este projeto faz parte da minha evolução como desenvolvedor, sendo um dos primeiros contatos com o framework Angular.
+
+---
+
+## 👨‍💻 Autor
+
+**Mycael Mythel**
+
+* LinkedIn: https://www.linkedin.com/in/mycael-mythel
+
+---
+
+## 📈 Evolução
+
+Este projeto representa uma etapa importante da minha evolução, saindo de projetos básicos com JavaScript para o uso de frameworks modernos como Angular.
